@@ -1,0 +1,12 @@
+out-*/
+*.png
+*.blend
+*.blend1
+*.log
+*.tar.zst
+*.sha256
+__pycache__/
+.DS_Store
+sources/
+build-*/
+install-*/
